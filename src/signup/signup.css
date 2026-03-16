@@ -16,11 +16,13 @@
     font-size: 1.9rem;
     font-weight: 700;
     color: #0f172b;
+    text-align: center;
 }
 
 .subhead {
     margin-top: -12px;
     opacity: 0.6;
+    text-align: center;
 }
 
 .inputBox {
@@ -77,4 +79,8 @@
 
 .link:hover {
     opacity: 0.6;
+}
+
+.minText {
+    text-align: center;
 }
