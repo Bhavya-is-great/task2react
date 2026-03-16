@@ -1,0 +1,80 @@
+.signup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    max-width: 450px;
+    width: 100%;
+    gap: 1rem;
+}
+
+.head {
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #0f172b;
+}
+
+.subhead {
+    margin-top: -12px;
+    opacity: 0.6;
+}
+
+.inputBox {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    width: 100%;
+    gap: 0.5rem;
+}
+
+.inputBox input {
+    width: 100%;
+    background: #f8fafc;
+    border: 2px solid #cad5e2;
+    border-radius: 10px;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.inputBox input:focus {
+    border: 2px solid #a0afc3;
+}
+
+.inputBox input::placeholder {
+    font-size: 0.9rem;
+}
+
+.inputBox label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    opacity: 0.7;
+}
+
+.submitBtn {
+    width: 100%;
+    background: #1d293d;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    padding: 1rem;
+    font-weight: 600;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.link {
+    color: #0f172b;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.link:hover {
+    opacity: 0.6;
+}
